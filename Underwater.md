@@ -1,2 +1,2 @@
-#Sinopsis:
+#Underwater:
 Underwater it’s a Zork type game that, as the title says, takes place on an underwater laboratory. First when you start the player finds herself on a place that he did not know, and he also doesn’t know how he had arrived there. His objective is to find a response to those answers and also to find the way back to the surface.
