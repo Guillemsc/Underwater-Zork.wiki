@@ -6,3 +6,4 @@ The M.A.R laboratories (Mental Artificial Reality) is a place build underwater b
 But then, because of the wars between the most powerful continents of the world, the project was abandoned, and all the bodies to make the experiments were left, sleeping due to narcotics that were administrated regularly by a computer, on a special room with all the necessary to survive. For some unknown reason, you wake up from the endless dream.
 #You
 You are Markus Braid, a 42 old very smart surgeon, from a little city from New Zeeland with dead parents and no wife and kids. He was always blaming about his city and his friends so, when he disappeared, nobody really cared that much.
+#Map
