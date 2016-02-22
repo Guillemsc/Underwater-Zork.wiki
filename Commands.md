@@ -7,6 +7,7 @@
 #Environment
 * "open" -> to open doors or boxes.
 * "hide" -> to be hided on the somewhere.
+* "scream" -> you scream for some help.
 
 #Items
 * "take [itemName]" -> to put it into the inventory.
