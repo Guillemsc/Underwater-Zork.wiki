@@ -7,3 +7,4 @@ But then, because of the wars between the most powerful continents of the world,
 #You
 You are Markus Braid, a 42 old very smart surgeon, from a little city from New Zeeland with dead parents and no wife and kids. He was always blaming about his city and his friends so, when he disappeared, nobody really cared that much.
 #Map
+![asd](http://i.imgur.com/LJEulUT.png?1)
