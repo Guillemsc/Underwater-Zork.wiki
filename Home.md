@@ -1,6 +1,6 @@
 #Underwater Wiki:
 This is the Git Wiki referring to the Underwater Project, a Zork type game coded in C++ as an student exercice. The code is avaliable on the repository; feel free to download it. For more information about the game, go to the following links:
-* Background/Story
+* [[Story|Story]] 
 * Items
 * NPCs
 * Commands
