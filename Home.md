@@ -5,4 +5,4 @@ This is the Git Wiki referring to the Underwater Project, a [Zork](http://textad
 * [[NPC's|NPC's]] 
 * [[Commands|Commands]]
 
-###Link to webpage: http://guillemsc.github.io/Underwater-Zork
+####Link to webpage: http://guillemsc.github.io/Underwater-Zork
